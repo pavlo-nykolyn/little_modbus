@@ -1,0 +1,6 @@
+# CodeBlock project files
+*.cbp
+*.layout
+# directories that contain object and executable files
+bin
+obj
